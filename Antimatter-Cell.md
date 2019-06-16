@@ -4,6 +4,6 @@ The antimatter 125g cell is used to make the antimatter 1 gram cell, the antimat
 # Recipe
 ## 125mg
 This recipe uses any item in the matter slot (which holds a bookcase in this image)
-![](https://imgur.com/a/zcuwIOU)
+![](https://imgur.com/a/zcuwIOU.png)
 ## 1g
-![](https://imgur.com/a/BNRHKvf)
+![](https://imgur.com/a/BNRHKvf.png)
